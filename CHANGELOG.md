@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.7
+
+- Updated development and build dependencies (Terser, fast-xml-parser, cross-spawn, and semver).
+
 ## 0.4.6
 
 - Updated WordPress build tooling and glob, removed the legacy uuid dependency, and upgraded the development proxy middleware.
