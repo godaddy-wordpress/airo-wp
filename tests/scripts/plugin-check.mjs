@@ -26,7 +26,7 @@ const WP_ENV_HOME = path.join( ROOT, 'builds', 'pcp-wp-env-home' );
 // Pin WordPress core. Left unset, wp-env clones WordPress/WordPress and checks
 // out the newest tag, so this lane silently tracks whatever core shipped most
 // recently. Default matches readme.txt's "Tested up to".
-const WP_VERSION = process.env.WP_VERSION || '7.1';
+const WP_VERSION = process.env.WP_VERSION || '7.2';
 
 if ( ! existsSync( ZIP_SRC ) ) {
 	console.error( '✗ builds/airo-wp.zip not found — run npm run build:zip first.' );
