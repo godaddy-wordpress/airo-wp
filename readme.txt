@@ -2,9 +2,9 @@
 Contributors: godaddy
 Tags: airo, godaddy, mcp, ai, block-patterns
 Requires at least: 6.9
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.4.6
+Stable tag: 0.4.8
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -112,6 +112,12 @@ PHP 7.4 is the minimum. PHP 8.3 is the recommended version for local development
 Runtime Composer packages are namespace-prefixed with Strauss into `dependencies/` so they do not clash with other plugins' autoloaders.
 
 == Changelog ==
+
+= 0.4.8 =
+* Update npm dependencies for packaging, builds, and WordPress Playground.
+
+= 0.4.7 =
+* Updated development and build dependencies (Terser, fast-xml-parser, cross-spawn, and semver).
 
 = 0.4.6 =
 * Updated WordPress build tooling and glob, removed the legacy uuid dependency, and upgraded the development proxy middleware.
